@@ -1,0 +1,7 @@
+id = "ohnightfall-theme"
+name = "OhNightfall"
+version = "0.0.1"
+schema_version = 1
+authors = ["cassiomaciell"]
+description = "Just another dark theme extension"
+repository = "https://github.com/cassiomaciell/ohnightfall"
